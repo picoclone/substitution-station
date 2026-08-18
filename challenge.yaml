@@ -1,0 +1,7 @@
+slug: substitution-station
+title: Substitution Station
+category: cryptography
+difficulty: easy
+points: 150
+codec: xorb64
+repo_url: https://github.com/sparflag/substitution-station
